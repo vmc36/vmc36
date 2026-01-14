@@ -1,5 +1,4 @@
-# Olá, eu sou o Vinicius! 👋
- Front-end Developer 💻📱
+# Vinicius Modesto - Front-end Developer
 
 ✉️ Email : viniciusmodesto.dev@gmail.com
 
