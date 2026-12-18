@@ -1,4 +1,4 @@
-# Vinicius Modesto - Front-end Developer
+# Vinicius Modesto - Applied AI Developer 
 
 ✉️ Email : viniciusmodesto.dev@gmail.com
 
